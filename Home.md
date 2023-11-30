@@ -13,13 +13,3 @@ APCUPSD or NUT work like a charm for low level things like battery calibration o
 sups focuses and excels exactly on those scenarios. It is designed to be simple and flexible enough to allow you to define complex use cases by just calling the app multiple times with different arguments. 
 
 For example, if you want to check 4 different UPSs every minute and control 4 remote machines at 4 different battery levels, you can add something like that on your crontab.
-
-```bash
-* * * * * sups --port /dev/usb/hiddev0 --remote-monitoring device1.domain.com --threshold 90
-* * * * * sups --port /dev/usb/hiddev1 --remote-monitoring device2.domain2.com --threshold 50
-* * * * * sups --port /dev/usb/hiddev2 --remote-monitoring 192.168.2.142 --threshold 60
-* * * * * sups --port /dev/usb/hiddev3 --local-monitoring --threshold 30
-```
-
-
-
