@@ -15,7 +15,21 @@ sudo sups --port /dev/usb/hiddev1
 ```
 ![image](https://github.com/kastaniotis/sups/assets/1822122/06eb1e6f-92e3-4ff5-803d-78c194633e14)
 
-If you want the output in json, you can use the --json argument
+
+If you don't know the dev files or your devices, you can use
+
+``` bash
+find /dev -name hidd*
+```
+
+You will get something like
+
+``` bash
+/dev/usb/hiddev0
+/dev/usb/hiddev1
+```
+
+If you want the app's output in json, you can use the --json argument
 
 
 ``` bash
