@@ -1,4 +1,4 @@
-No configuration is required to run the application. You can just call it and it will try to detect any connected HID compatible UPS devices
+No configuration is required to run the application. You can just call it and it will try to detect any USB connected HID compatible UPS devices
 
 ``` bash
 sudo sups
