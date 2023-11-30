@@ -8,7 +8,7 @@ You might need root permissions to run the application, depending on the ownersh
 
 The response takes a couple of seconds, since the info is broadcasted from the device to the HID interface at random intervals (we are not doing any IOCTL stuff). 
 
-If you want to define a specific UPS than the one that autodetect uses (first one), you can define your own target dev file with the --port argument.
+If you want to define a specific UPS other than the one that autodetect uses (first one), you can define your own target dev file with the --port argument.
 
 ``` 
 sudo sups --port /dev/usb/hiddev1
