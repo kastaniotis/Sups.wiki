@@ -7,15 +7,6 @@ It is not meant as a complete replacement for APCUPSD or NUT.
 It is meant as an easy to maintain and use alternative that provides the most common functionality required by a UPS. This includes
 
 - Query for basic battery and AC power presence information
-``` json
-{
-    "Port": "/dev/usb/hiddev0", 
-    "Charge": 100,
-    "ACPresent": true,
-    "Time": 40,
-    "ChargerStatus": "Charged",
-    "ShutdownThreshold": 50,
-    "Monitoring": false
-}
-```
+![image](https://github.com/kastaniotis/Sups/assets/1822122/10954b9f-5032-4b41-aae3-54ba96d1ce60)
+
 - Allow shutting down local or remote machines based on battery charge levels.
