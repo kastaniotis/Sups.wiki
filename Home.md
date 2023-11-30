@@ -11,5 +11,3 @@ sups focuses on being flexible and easy to use for simple or complex everyday UP
 APCUPSD or NUT work like a charm for low level things like battery calibration of specific UPS devices, but are difficult to work with when you need to define complex everyday scenarios, like reading multiple UPSs and shutting down multiple remote devices on separate predefined battery levels in case of a power outage.
 
 sups focuses and excels exactly on those scenarios. It is designed to be simple and flexible enough to allow you to define complex use cases by just calling the app multiple times with different arguments. 
-
-For example, if you want to check 4 different UPSs every minute and control 4 remote machines at 4 different battery levels, you can add something like that on your crontab.
