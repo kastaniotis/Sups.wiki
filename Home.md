@@ -2,7 +2,7 @@
 
 sups (for simple ups) is a small application that allows you to do quick queries on usb connected UPS devices with 0 (or minimal) configuration.
 
-![image](https://github.com/kastaniotis/Sups/assets/1822122/d1fa5cc5-8d71-4c1c-851a-eb9369be1087)
+![image](https://github.com/kastaniotis/Sups/assets/1822122/595c1c51-d196-4cfd-881d-5e365fae455e)
 
 It is not meant as a complete replacement for APCUPSD or NUT (or the vendor provided software) 
 
