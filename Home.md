@@ -2,7 +2,7 @@
 
 sups (for simple ups) is a small application that allows you to do quick queries on usb connected UPS devices with 0 (or minimal) configuration.
 
-![image](https://github.com/kastaniotis/Sups/assets/1822122/595c1c51-d196-4cfd-881d-5e365fae455e)
+![image](https://github.com/kastaniotis/Sups/assets/1822122/10fc0ce2-1072-4ace-abe8-71df28a3fc7f)
 
 The application looks on its own for HID compatible devices under /dev and tries to connect to the first one that it finds.
 
