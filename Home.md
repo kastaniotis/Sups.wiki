@@ -12,7 +12,7 @@ You can define your own device using the --port argument
 sudo ./sups --port /dev/usb/hiddev1
 ```
 
-If you want to shutdown the local machine below a certain battery level, you can use the --monitoring argument. The default threshold is 50% as this is the minimum safe level for cheap lead acid batteries. But you can also define your own threshold using the argument --threshold and passing the percentage. Like
+If you want to shutdown the local machine below a certain battery level, you can use the --local-monitoring argument. The default threshold is 50% as this is the minimum safe level for cheap lead acid batteries. But you can also define your own threshold using the argument --threshold and passing the percentage. Like
 
 ```bash
 sudo sups --monitoring --threshold 30
