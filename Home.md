@@ -4,6 +4,20 @@ sups (for simple ups) is a small application that allows you to do quick queries
 
 ![image](https://github.com/kastaniotis/Sups/assets/1822122/595c1c51-d196-4cfd-881d-5e365fae455e)
 
+The application looks on its own for HID compatible devices under /dev and tries to connect to the first one that it finds.
+
+You can define your own device using the --port argument
+
+```bash
+sudo ./sups --port /dev/usb/hiddev1
+```
+
+If you want to shutdown the local machine below a certain battery level, you can use the --monitoring argument. The default threshold is 50% as this is the minimum safe level for cheap lead acid batteries. But you can also define your own threshold using the argument --threshold and passing the percentage. Like
+
+```bash
+sudo sups --monitoring --threshold 30
+```
+
 It is not meant as a complete replacement for APCUPSD or NUT (or the vendor provided software) 
 
 sups focuses on being flexible and easy to use for simple or complex everyday UPS scenarios. 
